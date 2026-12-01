@@ -138,14 +138,14 @@
               <div class="swiper-wrapper align-items-center">
 
                 <div class="swiper-slide">
-                  <img src="assets/img/portfolio/front.jpg" alt="">
+                  <img src="assets/img/portfolio/image (7).jpg" alt="">
                 </div>
 
                 <div class="swiper-slide">
   <div class="video-thumbnail" onclick="openVideo()">
     
-    <img src="assets/img/portfolio/aws.jpg"
-         alt="AWS Project Video">
+    <img src="assets/img/portfolio/image (5).jpg"
+        alt="AWS Project Video">
 
     <div class="video-play-icon">
       <i class="bi bi-play-fill"></i>
@@ -154,11 +154,11 @@
   </div>
 </div>
 <div class="swiper-slide">
-                  <img src="assets/img/portfolio/A.jpg" alt="">
+                  <img src="assets/img/portfolio/image (6).jpg" alt="">
                 </div>
 
                 <div class="swiper-slide">
-                  <img src="assets/img/portfolio/sss.jpg" alt="">
+                  <img src="assets/img/portfolio/image (8).jpg" alt="">
                 </div>
 
               </div>
@@ -168,23 +168,35 @@
 
           <div class="col-lg-4">
             <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
-              <h3>Project information</h3>
-              <ul>
-                <li><strong>Project Type</strong>: Static Portfolio Website Deployment & Security</li>
-                <li><strong>Cloud Platform</strong>: AWS EC2</li>
-                <li><strong>Web Server</strong>: Nginx</li>
-                <li><strong>Operating System</strong>: Linux</li>
-                <li><strong>Security</strong>: HTTPS / SSL-TLS / PKI</li>
-              </ul>
-            </div>
-            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
-              <h2>Secure Website Deployment on AWS EC2</h2>
-              <p>
-                I deployed and secured a website on an AWS EC2 instance running Ubuntu Linux, using Nginx as the web server. I connected to the server securely via SSH, configured the web server, uploaded and served website files, and implemented HTTPS using SSL/TLS certificates.
-This project also gave me practical experience with Public Key Infrastructure (PKI), including public/private keys, digital certificates, and Certificate Authorities. It strengthened my understanding of how cloud infrastructure, web servers, networking, and security work together to deliver a secure web application.
-Technologies: AWS EC2 • Ubuntu Linux • Nginx • SSH • SSL/TLS • HTTPS • PKI
+              
+<h3>Project information</h3>
+<ul>
+  <li><strong>Project Type</strong>: Full-Stack Application Containerization &amp; CI/CD Deployment</li>
+  <li><strong>Cloud Platform</strong>: Amazon Web Services (AWS)</li>
+  <li><strong>Compute Service</strong>: Amazon EC2 (Ubuntu Linux)</li>
+  <li><strong>Containerization</strong>: Docker</li>
+  <li><strong>CI/CD Automation</strong>: GitHub Actions</li>
+  <li><strong>Container Registry</strong>: Amazon Elastic Container Registry (ECR)</li>
+  <li><strong>Application Stack</strong>: React &amp; Java Spring Boot</li>
+  <li><strong>Database</strong>: MongoDB Atlas</li>
+  <li><strong>Project Documentation</strong>: <a href="https://app.notion.com/p/AWS-Movie-Application-Deployment-Cloud-and-DevOps-Project-426da405754a80d1b176d38a4257382d?source=copy_link">Notion link</a></li>
+</ul>
+</div>
 
-              </p>
+<div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
+  <h2>Full-Stack Movie Application Deployment on AWS Using Docker &amp; GitHub Actions</h2>
+  <p>
+    I worked as the DevOps Engineer responsible for containerizing and deploying an existing full-stack movie application to AWS. I created separate Docker images for the React frontend and Java Spring Boot backend, establishing independent containerized environments for both application components.
+
+    I implemented CI/CD workflows using GitHub Actions to automate Docker image builds and publishing to Amazon Elastic Container Registry (ECR). I subsequently deployed the containerized application on an Ubuntu Linux EC2 instance and configured the backend to connect to MongoDB Atlas.
+
+    This project provided practical experience across the DevOps delivery lifecycle, including application containerization, CI/CD automation, container registry management, cloud infrastructure deployment, Linux administration, and database connectivity.
+
+    <br><br>
+    <strong>Technologies:</strong> AWS EC2 • Amazon ECR • Docker • GitHub Actions • CI/CD • Ubuntu Linux • React • Java Spring Boot • MongoDB Atlas
+  </p>
+</div>
+
             </div>
           </div>
 
@@ -239,7 +251,7 @@ Technologies: AWS EC2 • Ubuntu Linux • Nginx • SSH • SSL/TLS • HTTPS �
   <span class="video-close" onclick="closeVideo()">&times;</span>
 
   <video id="myVideo" controls>
-    <source src="assets/videos/testing.mp4" type="video/mp4">
+    <source src="assets/videos/movies.mp4" type="video/mp4">
     Your browser does not support the video tag.
   </video>
 
